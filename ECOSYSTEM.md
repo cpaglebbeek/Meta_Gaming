@@ -33,6 +33,12 @@ Zie `Meta_Master/ECOSYSTEMS.md` voor volledige repo-lijst. Niet via Meta_Gaming 
 
 Werknaam intern: "Gradius Lives!". Codenaam-thema: shoot-em-up / arcade-pioneers (Jarvis, Iwatani, Yokoi, Bushnell, Bunten...).
 
+## Lid: X68Horse (1 repo, sinds 07-12-2026)
+
+| Repo | Zichtbaarheid | Rol | Lokale pad |
+|---|---|---|---|
+| X68Horse | private, GPL-2.0 | Sharp X68000 in de browser op icthorsecloud.nl/x600: px68k-libretro → WebAssembly, bibliotheek, save-states, telefoon-joystick, snelstart Nemesis '94 | `~/projects/X68Horse` |
+
 ## Cross-member relaties
 
 - SteamDeckMSX speelt originele Konami-ROMs via openMSX-fork
